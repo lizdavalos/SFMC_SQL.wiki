@@ -6,6 +6,11 @@ For single email journeys you can avoid sending on weekends using:
 To Skip holidays create a data extension with the dates to not send and use:
 `WHERE GETDATE() NOT IN (SELECT HolidayDate FROM Holidays)`
 
-Limit a branch of a journey to only sending in an adjustable date range, create a data extension with the journey name, start date for sending and end date for sending)
+Limit a branch of a journey (in this case tied to a specific campaign) to only sending in an adjustable date range, create a data extension with start and end dates for sending:
 
-`WHERE GETDATE() IN (SELECT HolidayDate FROM Holidays AND JourneyName = 'MY JOURNEY NAME')`
+`LEFT JOIN JourneySchedule s
+ON m.campaignid = s.campaignid`
+
+`WHERE getdate() >= s.startdate
+AND getdate() < s.enddate 
+AND CampaignID = 'MY JOURNEY NAME')`
