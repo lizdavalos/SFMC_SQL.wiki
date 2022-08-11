@@ -1,5 +1,3 @@
-# Pausing SFMC Sends around Dates
-
 For single email journeys you can avoid sending on weekends using:
 `WHERE DATENAME(weekday, GETDATE()) NOT IN ('Sunday','Saturday')`
 
