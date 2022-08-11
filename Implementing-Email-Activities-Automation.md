@@ -5,6 +5,6 @@ This automation is designed to stored all email sends and engagement in data ext
 
 [Link to the package](https://drive.google.com/file/d/1-k-PzCM64EsxtBntjrw48HDVIaiyufnL/view?usp=sharing).
 
-Email Engagement Query example.
+[Email Engagement Query example](https://github.com/lizdavalos/SFMC_SQL/blob/main/EmailEngagement).
 
-All unsubscribed query example, including union of AutoSuppression list import for previous unsubscribes.
+[All unsubscribed query example](https://github.com/lizdavalos/SFMC_SQL/blob/main/All%20Unsubscribed%20Overwrite), including union of AutoSuppression list import for previous unsubscribes.
