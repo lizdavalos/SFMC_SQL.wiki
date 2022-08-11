@@ -1,0 +1,1 @@
+For journeys with complicated exit criteria or where you want a log of all Goal/Exits with reasons or the ability to pass goals met back to Salesforce campaigns you can create queries to find and identify journey exits. [An example flow chart is here](https://lucid.app/publicSegments/view/9a373839-ee70-4009-b6d0-876ae6586414/image.jpeg).
